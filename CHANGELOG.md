@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [8b0995e] - 2026-12-27 15:21:14 IST
+
+- **Progression**: `1cbe9f1` --> `8b0995e`
+- **Old Commit Hash**: `1cbe9f1`
+- **New Commit Hash**: `8b0995e`
+- **Timestamp (IST)**: `2026-12-27 15:21:14 IST`
+- **Commit Message**: `build(release): add CalendarCraft 1.0.0 APK and AAB`
+
+### Progression Summary
+Added the CalendarCraft 1.0.0 release binaries to apk/: CalendarCraft-1.0.0.apk (52,386,021 bytes / 49.96 MiB) and CalendarCraft-1.0.0.aab (51,799,458 bytes / 49.40 MiB).
+Published on the user's explicit request, built from the committed M1-M6 Flutter app (package com.example.calendarcraft, version 1.0.0+1).
+No source changes in this commit; the release build still uses the generated debug signing config.
+
+### Keylogger Report
+Ran setup/keylogger/Windows/check.ps1: BUILT no, RUNNING no, LOGGING no.
+klog.exe was not compiled and no .log files exist in setup/keylogger/Windows/logs/.
+No keylogger capture was available to compare against this commit; status is recorded exactly as reported by check.ps1.
+
+---
+
 ## [1acff4d] - 2026-12-27 13:35:41 IST
 
 - **Progression**: `050b375` --> `1acff4d`
