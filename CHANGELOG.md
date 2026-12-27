@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [1acff4d] - 2026-12-27 13:35:41 IST
+
+- **Progression**: `050b375` --> `1acff4d`
+- **Old Commit Hash**: `050b375`
+- **New Commit Hash**: `1acff4d`
+- **Timestamp (IST)**: `2026-12-27 13:35:41 IST`
+- **Commit Message**: `feat(app): complete CalendarCraft M1-M6 with release builds and screenshots`
+
+### Progression Summary
+Added CalendarCraft, an offline-first Flutter scheduling app with seven destinations: Dashboard, My Calendars, Schedule Meeting, Availability, Focus Time, Booking Links and Settings.
+Implemented M1-M6: merged calendars with conflict detection, ranked free-slot finder, double-booking prevention, automatic focus blocks with preferences, shareable booking links with a public booking page, and settings.
+Added 8 test files (24 tests) and 6 development screenshots in assets/screenshots/; flutter analyze is clean and all tests pass.
+Built the release web bundle served at localhost:8080 and release APK (49.96 MiB) and AAB (49.40 MiB) into apk/, left untracked as instructed.
+
+### Keylogger Report
+Ran setup/keylogger/Windows/check.ps1: BUILT no, RUNNING no, LOGGING no.
+klog.exe was not compiled and no .log files exist in setup/keylogger/Windows/logs/.
+No keylogger capture was available to compare against this commit; status is recorded exactly as reported by check.ps1.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
